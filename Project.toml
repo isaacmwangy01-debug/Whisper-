@@ -1,0 +1,29 @@
+[project]
+name = "quant-master"
+version = "5.8.0"
+description = "Quant Master & Sports Jackpot v5.8 - Live Internet + AI Reasoning"
+requires-python = ">=3.9"
+dependencies = [
+    "certifi",
+    "pillow",
+    "pymupdf",
+    "python-docx",
+    "openpyxl",
+    "pandas",
+]
+
+[project.optional-dependencies]
+ocr = [
+    "opencv-python",
+    "pytesseract",
+]
+android = [
+    "pyjnius",
+]
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["main"]
